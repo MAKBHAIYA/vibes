@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-built websites: pros and cons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>AI wrote the draft. <mark>You</mark> make it yours.</h1>
+    <p class="lede">The Vibes workshop lets you use AI to start a website, then asks you to prove you can build on it. Here is what AI-made websites do well, where they fall short, and how the workshop rules handle both.</p>
+  </header>
+
+  <section>
+    <h2>Where AI is allowed in Vibes</h2>
+    <p>The workshop uses AI for exactly one step. Everything else has to be your own work.</p>
+    <ol class="flow">
+      <li><span class="tag you">You only</span><div><strong>Write the AI prompt</strong><span class="d">Don't use AI to write it. Organizers say they will know and reject it.</span></div></li>
+      <li><span class="tag ai">AI helps</span><div><strong>Generate the base site</strong><span class="d">A chatbot makes the starting HTML and CSS about something you care about.</span></div></li>
+      <li><span class="tag you">You only</span><div><strong>Make 5 unique edits</strong><span class="d">Colors, font sizes, angles, words, HTML tags. Commit them as "edits".</span></div></li>
+      <li><span class="tag you">You only</span><div><strong>Build 3 high-quality features</strong><span class="d">Carousel, navbar, new pages, CSS animations, interactive JavaScript. No AI.</span></div></li>
+      <li><span class="tag you">You only</span><div><strong>Write the README</strong><span class="d">What you made and what you learned, then deploy with GitHub Pages.</span></div></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Pros and cons</h2>
+    <p>Tap any point to see how it connects to the workshop.</p>
+    <div class="bar">
+      <button type="button" data-f="both" aria-pressed="true">Both</button>
+      <button type="button" data-f="pro" aria-pressed="false">Pros</button>
+      <button type="button" data-f="con" aria-pressed="false">Cons</button>
+    </div>
+
+    <div class="cols" id="cols">
+      <div class="col pro" data-k="pro">
+        <h3>Pros</h3>
+        <details class="item"><summary>Fast first draft</summary><p>A chatbot can produce a working page in seconds, so you skip the blank-file problem.<span class="rule">Workshop: the AI builds the base of your site.</span></p></details>
+        <details class="item"><summary>Lower barrier to starting</summary><p>You don't need to know HTML or CSS yet to see something real on screen, which keeps beginners motivated.<span class="rule">Workshop: you learn the basics after the first draft exists.</span></p></details>
+        <details class="item"><summary>A working example to learn from</summary><p>Reading generated code shows you how index.html and styles.css fit together.<span class="rule">Workshop: the 5 edits start here.</span></p></details>
+        <details class="item"><summary>More time for creative parts</summary><p>When the boilerplate is done, you can spend your energy on design, features and ideas.<span class="rule">Workshop: free creative rein for the 3 features.</span></p></details>
+        <details class="item"><summary>Quick to try variations</summary><p>You can ask for a different layout or theme and compare, instead of rewriting everything.</p></details>
+      </div>
+
+      <div class="col con" data-k="con">
+        <h3>Cons</h3>
+        <details class="item"><summary>Generic, no personality</summary><p>AI sites tend to look alike. They lack the human touch that makes a project feel like yours.<span class="rule">Workshop: the guide says the AI site lacks personality and asks you to fix it.</span></p></details>
+        <details class="item"><summary>You may not understand the code</summary><p>Copy-pasting without reading means you can't debug it or explain it, and nothing sticks.<span class="rule">Workshop: your README says what you learned.</span></p></details>
+        <details class="item"><summary>Bugs and wrong answers</summary><p>Generated code can be broken, outdated or half-finished. Without the basics, you won't spot why.</p></details>
+        <details class="item"><summary>Easy to lean on it too much</summary><p>If AI does every step, you skip the practice that builds real skill.<span class="rule">Workshop: the 3 features must be done with no AI.</span></p></details>
+        <details class="item"><summary>Hard to prove it's your work</summary><p>When AI writes your prompt or your features, reviewers can't see your thinking.<span class="rule">Workshop: an AI-written prompt gets rejected.</span></p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="verdict">
+    <h2>The balance Vibes aims for</h2>
+    <ul>
+      <li>Use AI for speed on the boring first draft.</li>
+      <li>Use your own words, edits and features for everything that shows who you are.</li>
+      <li>Keep commits as a record: all the ai code, then edits, then your features.</li>
+      <li>If you get stuck, ask your leader or post in #vibes instead of reaching for a chatbot.</li>
+    </ul>
+  </section>
+
+  <footer>Based on the Hack Club Vibes workshop guide.</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
